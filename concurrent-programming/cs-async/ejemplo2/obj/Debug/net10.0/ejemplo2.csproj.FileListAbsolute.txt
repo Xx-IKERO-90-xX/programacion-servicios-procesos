@@ -1,0 +1,15 @@
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.AssemblyInfoInputs.cache
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.AssemblyInfo.cs
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.csproj.CoreCompileInputs.cache
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.sourcelink.json
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\bin\Debug\net10.0\ejemplo2.exe
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\bin\Debug\net10.0\ejemplo2.deps.json
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\bin\Debug\net10.0\ejemplo2.runtimeconfig.json
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\bin\Debug\net10.0\ejemplo2.dll
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\bin\Debug\net10.0\ejemplo2.pdb
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.dll
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\refint\ejemplo2.dll
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.pdb
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ejemplo2.genruntimeconfig.cache
+C:\Users\Ikero\Desktop\programación-servicios-procesos\concurrent-programming\cs-async\ejemplo2\obj\Debug\net10.0\ref\ejemplo2.dll
